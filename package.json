@@ -1,0 +1,9 @@
+{
+  "name": "fittrack-static-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A static fitness tracking demo with sample data and browser-local persistence",
+  "scripts": {
+    "start": "npx --yes http-server . -p 3000 -c-1"
+  }
+}
